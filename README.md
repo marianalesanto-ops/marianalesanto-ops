@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./4754481-hd_1920_1080_24fps.mp4" width="100%" alt="Banner Mariana Santo" />
+  <img src="./banner.gif" width="100%" alt="Banner Mariana Santo" />
 </div>
 
 <div align="center">
