@@ -2,31 +2,17 @@
   <img src="./banner.gif" width="100%" alt="Banner Mariana Santo" />
 </div>
 <div align="center">
-  <h2>Mariana Santo</h2>
+  <h2>Mariana Santo </h2>
   <h4>
   
         Sou estudante do primeiro período de Ciência da Computação no CESAR School. Seja Bem-vindo ao meu perfil!
 
         I am a first-semester Computer Science student at CESAR School. Welcome to my profile!
+        
+  <a href="https://www.linkedin.com/in/mariana-santo-byte" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-5C0A0E?style=for-the-badge&logo=linkedin&logoColor=white" height="25" /></a>
 
   </h4>
 </div>
-
-<img src="https://img.shields.io/badge/-5C0A0E?style=flat-square" width="100%" height="3" />
-
-## Sobre mim | About Me
-
-🎯 **Atualmente | Currently**
-
-· Tenho me aprofundado no Python e no C++ voltado para o Arduino. <br>
-&nbsp;&nbsp;<sub>I have been deepening my knowledge of Python and C++ focused on Arduino. </sub>
-
-<br>
-
-🕹️ **Passatempos | Hobbies**
-
-· Jogar videogame | Desenhar | Ouvir música<br>
-&nbsp;&nbsp;<sub> Playing video games | Drawing | Listening to music </sub>
 
 <img src="https://img.shields.io/badge/-5C0A0E?style=flat-square" width="100%" height="3" />
 
@@ -86,7 +72,23 @@
 
 <img src="https://img.shields.io/badge/-5C0A0E?style=flat-square" width="100%" height="3" />
 
-## Contatos | Contacts
+## Sobre mim | About Me
+
+🎯 **Atualmente | Currently**
+
+· Tenho me aprofundado no Python e no C++ voltado para o Arduino. <br>
+&nbsp;&nbsp;<sub>I have been deepening my knowledge of Python and C++ focused on Arduino. </sub>
+
+<br>
+
+🕹️ **Passatempos | Hobbies**
+
+· Jogar videogame | Desenhar | Ouvir música<br>
+&nbsp;&nbsp;<sub> Playing video games | Drawing | Listening to music </sub>
+
+<img src="https://img.shields.io/badge/-5C0A0E?style=flat-square" width="100%" height="3" />
+
+## Contatos | Contacts 
 
 Estou aberta a conversas sobre a área de tech!! | I am open to talking about the tech field!!
 
