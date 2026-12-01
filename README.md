@@ -17,6 +17,9 @@
 
 <img src="https://img.shields.io/badge/GitHub-360407?style=for-the-badge&logo=github&logoColor=white" height="25" /> <img src="https://img.shields.io/badge/VS%20Code-360407?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" height="25" /> <img src="https://img.shields.io/badge/Arduino-360407?style=for-the-badge&logo=arduino&logoColor=00979D" height="25" /> <img src="https://img.shields.io/badge/Tinkercad-360407?style=for-the-badge&logo=tinkercad&logoColor=white" height="25" />
 
+## Áreas de interesse
+Desenvolvimento de jogos e Computação Gráfica | Cybersegurança | Desenvolvimento de Software 
+
 ## Principais projetos
 
 🚥 **Noisy Light** 
