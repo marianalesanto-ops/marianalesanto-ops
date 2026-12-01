@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="./4754481-hd_1920_1080_24fps.mp4" width="100%" alt="Banner Mariana Santo" />
+</div>
+
+<div align="center">
   <h2>Mariana Santo</h2>
   <h4>Sou estudante do primeiro período de Ciência da Computação no CESAR School. Seja Bem-vindo ao meu perfil!</h4>
 </div>
