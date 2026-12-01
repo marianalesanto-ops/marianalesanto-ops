@@ -5,7 +5,7 @@
   <h2>Mariana Santo </h2>
   <h4>
   
-        Sou estudante do primeiro período de Ciência da Computação no CESAR School. Seja Bem-vindo ao meu perfil!
+        Sou uma estudante do primeiro período de Ciência da Computação no CESAR School. Seja Bem-vindo ao meu perfil!
 
         I am a first-semester Computer Science student at CESAR School. Welcome to my profile!
         
