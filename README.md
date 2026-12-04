@@ -10,7 +10,7 @@
         I am a first-semester Computer Science student at CESAR School. Welcome to my profile!
         
   <a href="https://www.linkedin.com/in/mariana-santo-byte" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-5C0A0E?style=for-the-badge&logo=linkedin&logoColor=white" height="25" /></a>
-  <a href="https://marianalesanto-ops.github.io/Portif-lio-de-Mariana-Lima-do-Esp-rito-Santo/index.html" target="_blank">
+  <a href="https://marianalesanto-ops.github.io/Portfolio-Pessoal/" target="_blank">
   <img src="https://img.shields.io/badge/PORTF%C3%93LIO-5a0c0c?style=for-the-badge" alt="Portfólio" height="25" />
   </a>
   
